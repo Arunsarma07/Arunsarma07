@@ -1,19 +1,65 @@
-<h1 align="center">Hi 👋, I'm Narasimha Arun Oruganti</h1>
-<h3 align="center">Software Development Engineer @ Amazon Web Services (ElastiCache), Tech enthusiast</h3>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=180&section=header&text=Narasimha%20Arun%20Oruganti&fontSize=40&fontColor=A8E6FF&animation=fadeIn&fontAlignY=38&desc=Software%20Engineer%20%40%20AWS%20ElastiCache&descAlignY=60&descSize=18" width="100%" alt="Narasimha Arun Oruganti, Software Engineer at AWS ElastiCache" />
 
-- 💬 Ask me about **Software Engineering, Full stack development, Movies, Web series, and music.**
-
-- 📫 How to reach me **arunsarma02@gmail.com**
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/norugant" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="narasimha-arun-oruganti" height="30" width="40" /></a>
-<a href="https://www.leetcode.com/narasimhaarun07" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="narasimhaarun07" height="30" width="40" /></a>
+<p align="center">
+  <a href="https://github.com/Arunsarma07">
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=18&duration=3000&pause=800&color=2C9AB7&center=true&vCenter=true&width=600&lines=Building+distributed+in-memory+data+systems;Contributing+to+Valkey+%2B+valkey-search;Caching+SQL+queries+so+your+database+doesn't+have+to" alt="Typing intro" />
+  </a>
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://angular.io" target="_blank" rel="noreferrer"> <img src="https://angular.io/assets/images/logos/angular/angular.svg" alt="angular" width="40" height="40"/> </a> <a href="https://angular.io" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/angularjs/angularjs-original-wordmark.svg" alt="angularjs" width="40" height="40"/> </a> <a href="https://aws.amazon.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="aws" width="40" height="40"/> </a> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cs/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" alt="csharp" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://kubernetes.io" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/kubernetes/kubernetes-icon.svg" alt="kubernetes" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> </p>
+<p align="center">
+  <a href="https://linkedin.com/in/norugant"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://leetcode.com/narasimhaarun07"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" /></a>
+  <a href="mailto:arunsarma02@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+</p>
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=arunsarma07&show_icons=true&locale=en&layout=compact" alt="arunsarma07" /></p>
+---
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=arunsarma07&show_icons=true&locale=en" alt="arunsarma07" /></p>
+```console
+$ valkey-cli
+127.0.0.1:6379> HGETALL engineer:arun
+ 1) "role"        2) "SDE @ AWS ElastiCache"
+ 3) "based_in"    4) "Seattle, WA"
+ 5) "focus"       6) "distributed in-memory data systems"
+ 7) "education"   8) "MS Computer Science, Arizona State University"
+ 9) "previously" 10) "L&T Technology Services"
+11) "off_hours"  12) "piano, movies, web series"
+127.0.0.1:6379> TTL engineer:arun
+(integer) -1   # not expiring anytime soon
+```
+
+### ⚡ What I work on
+
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <h4>🗄️ <a href="https://github.com/valkey-io/valkey">Valkey</a></h4>
+      The open-source, high-performance key-value store behind ElastiCache.
+    </td>
+    <td width="33%" valign="top">
+      <h4>🔎 <a href="https://github.com/valkey-io/valkey-search">valkey-search</a></h4>
+      Vector similarity, full-text, tag and numeric search, all in memory.
+    </td>
+    <td width="33%" valign="top">
+      <h4>☕ <a href="https://github.com/aws/aws-advanced-jdbc-wrapper/blob/main/docs/using-the-jdbc-driver/using-plugins/UsingTheRemoteQueryCachePlugin.md">JDBC query caching</a></h4>
+      Remote Query Cache Plugin: cache SQL results in Valkey with a single query hint.
+    </td>
+  </tr>
+</table>
+
+### 🛠️ Toolbox
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=c,cpp,rust,java,py,aws,docker,kubernetes,postgres,redis&perline=10" alt="C, C++, Rust, Java, Python, AWS, Docker, Kubernetes, PostgreSQL, Valkey/Redis" />
+</p>
+
+### 📂 Earlier projects (grad school)
+
+| Project | What it is | Stack |
+|---|---|---|
+| [Deep learning image recognition + custom load balancer](https://github.com/Arunsarma07/Deeplearning-image-recognition-with-custom-build-Load-balancer) | Image recognition service scaled behind a load balancer I built | Python, AWS |
+| [Smart classroom assistant (FaaS)](https://github.com/Arunsarma07/Smart-classroom-assistant-using-FAAS) | Serverless pipeline for a classroom assistant | Python, AWS Lambda |
+| [Real-time embedded systems on Zephyr](https://github.com/Arunsarma07/Real-time-embedded-system-projects-using-Zephyr) | Real-time embedded projects on the Zephyr RTOS | C |
+| [P2P handwritten digit recognition](https://github.com/Arunsarma07/P2P-Handwritten-digit-recognition-Android-application) | Android app that recognizes handwritten digits across peer devices | Java, Android |
+
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2C5364,50:203A43,100:0F2027&height=100&section=footer" width="100%" alt="" />
